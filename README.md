@@ -18,3 +18,18 @@ Déployer un SIEM de zéro, écrire des règles de détection et automatiser une
 - [ ] Règles de détection personnalisées (MITRE ATT&CK T1110)
 - [ ] Blocage automatique de l'IP attaquante
 - [ ] Playbook de réponse à incident
+
+
+## Réseau du lab
+Le serveur a deux cartes réseau : le NAT pour accéder à Internet, et un réseau privé hôte pour l'administration et les échanges entre les VM.
+
+![Réseau du serveur](captures/01-reseau-nat-hostonly.png)
+
+L'administration se fait à distance, en SSH.
+
+![Connexion SSH](captures/03-connexion-ssh.png)
+
+## Difficultés rencontrées
+**Pas d'adresse IP en mode pont sur le Wi-Fi.** La VM ne recevait rien du DHCP. J'ai remplacé le pont par deux cartes : NAT et réseau privé hôte. Le lab est aussi isolé du réseau domestique.
+
+![VM sans adresse IP](captures/02-probleme-pont-wifi.png)
